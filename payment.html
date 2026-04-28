@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment - DEVIN Games Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div style="text-align:center; padding:50px;">
+
+    <h1>Complete Your Payment</h1>
+
+    <p id="gameName"></p>
+
+    <img src="https://scontent.fktm17-1.fna.fbcdn.net/v/t1.15752-9/677909516_1324669816217285_1812301636927244537_n.jpg?stp=dst-jpg_p480x480_tt6&_nc_cat=106&ccb=1-7&_nc_sid=0024fc&_nc_ohc=cXF5tcYAxusQ7kNvwFN8Stw&_nc_oc=AdrX0Xk9SZbGM-a2IoNW3X0Ju3Cf_zGOWzIvyUPEReZVU-rcf27_VSkHbpDzBjAqa3_l8HtrxCfgu-VHfm_N_scX&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.fktm17-1.fna&_nc_ss=7a22e&oh=03_Q7cD5AHL2tHPm3gr9abt5R_taBIR11hZlrQBU9ZLvAuwbYtOOw&oe=6A1827F9" style="width:250px; margin:20px;">
+
+    <p>Scan and pay using eSewa</p>
+
+    <h3>After payment:</h3>
+    <p>Send screenshot to our Instagram 📩</p>
+
+    <a href="https://www.instagram.com/devingames_shop/" target="_blank">
+        <button style="padding:10px 20px; font-size:18px;">Message on Instagram</button>
+    </a>
+
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const game = params.get("game");
+
+document.getElementById("gameName").innerText = "Game: " + game.toUpperCase();
+</script>
+
+</body>
+</html>

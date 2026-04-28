@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: url('https://i.pinimg.com/1200x/ad/ce/03/adce0390791750905a496dedde0fe38a.jpg') no-repeat center center/cover;
+    color: white;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.7);
+}
+
+.logo {
+    height: 80px;
+    margin-right: 20px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+.games {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+.game {
+    background: rgba(0,0,0,0.8);
+    margin: 15px;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    width: 220px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.game:hover {
+    transform: scale(1.05);
+}
+
+.game img {
+    width: 100%;
+    border-radius: 10px;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DEVIN Games Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="c:\Users\abjal\Downloads\devin.jpg" class="logo">
+    <h1>Devin Games Shop</h1>
+</header>
+
+<div class="games">
+
+    <div class="game" onclick="openGame('gta5')">
+        <img src="https://m.media-amazon.com/images/I/51MFu2e82VL._AC_UF894,1000_QL80_.jpg">
+        <h2>GTA 5</h2>
+        <p>Price: NPR 500</p>
+    </div>
+
+    <div class="game" onclick="openGame('rdr2')">
+        <img src="https://i.pinimg.com/736x/d2/a4/5c/d2a45cc2083abc8bf1c21e47e0b29c3a.jpg">
+        <h2>Red Dead Redemption 2</h2>
+        <p>Price: NPR 800</p>
+    </div>
+
+    <div class="game" onclick="openGame('acunity')">
+        <img src="https://i.pinimg.com/1200x/9d/98/4b/9d984b1ff74ee990a882e9c4c7448b00.jpg">
+        <h2>Assassin's Creed Unity</h2>
+        <p>Price: NPR 300</p>
+    </div>
+
+    <div class="game" onclick="openGame('greenhell')">
+        <img src="https://i.pinimg.com/736x/35/27/23/3527237c8f128e89fa3bba19e7cf87ed.jpg">
+        <h2>Green Hell</h2>
+        <p>Price: NPR 400</p>
+    </div>
+
+    <div class="game" onclick="openGame('eldenring')">
+        <img src="https://i.pinimg.com/736x/34/e2/96/34e296ff11b8b1472910dc0e316207e0.jpg">
+        <h2>Elden Ring</h2>
+        <p>Price: NPR 900</p>
+    </div>
+
+    <div class="game" onclick="openGame('wukong')">
+        <img src="https://i.pinimg.com/736x/1f/5d/57/1f5d57cb2365777af60e627b4dce8221.jpg">
+        <h2>Black Myth: Wukong</h2>
+        <p>Price: NPR 1000</p>
+    </div>
+
+</div>
+
+<script>
+function openGame(game) {
+    window.location.href = "payment.html?game=" + game;
+}
+</script>
+
+</body>
+</html>
